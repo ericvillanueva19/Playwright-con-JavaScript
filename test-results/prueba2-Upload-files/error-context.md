@@ -1,0 +1,193 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [active]:
+        - generic [ref=f1e1]:
+          - generic [ref=f1e2]:
+            - generic:
+              - img [ref=f1e6] [cursor=pointer]
+              - button [ref=f1e8] [cursor=pointer]:
+                - img [ref=f1e9]
+          - generic [ref=f1e16]:
+            - link [ref=f1e17] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/dbm/clk?sa=L&ai=CdmCHkh0ZaYjNIq3Dj-8P-rjngAye0qG9gwGZydW8gRXwLhABIMb71nlg1wGgAayyj6AByAEJqAMByAObBKoEiAJP0GV3-aSSwkPfqthJ2mOTBwxXjK-Y53Lc0J2cPB_NOY5-hadm3sXya0YQYfLKXuc0un5y_z3z76BGpZPVtUtyIU3_wzhtBub3UdSELh7p4m8R8HvPxf51__CV29B7akIlagdW0_bgScmB7WTBLBDv0K5uMBrKeM7heD_d9g7p19drfsEt1i-wD_torv-Vn-6GTO0ze9GMoi61U3ZVYAHPgGjEGKc-qbBCJd51u0xfKaQdr-8bTnmuRSRepdmDuUP5vPw8NGl7VLcaoHh-n3YNRbLg4eA4IK-CiyqZZUGaqZ0eFaGaPzDQwJmXVlLvgcQ0NMgHgwoIWVLLOYTp70qEmZrcW4Q-6FfABK3mi_WhBeAEA4gFrcmxtlSQBgGgBk2AB7zN8N8CqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrECqAfn17EC2AcA0ggvCIBhEAEYnQEyCIqCgICAgIAIOg2AQIDAgICAgKiAAqgDSL39wTpY-aP127f1kAPyCBthZHgtc3Vic3luLTM1MjA2MTczNDE2NjU1OTKACgOYCwHICwGADAGqDQJET-INEwjs2PXbt_WQAxWt4eMHHXrcGcDqDRMI4rT227f1kAMVreHjBx163BnA8A0BiA7___________8BsBOEipwf0BMA2BMN2BQB0BUByhYCCgD4FgGAFwGyFw4YAioKNjE2ODU3NjUwNaoYFwkAAAAAkE8IQRIKNjE2ODU3NjUwNRgBshgJEgKxXxhNIgEA0BkB&ae=1&num=1&cid=CAQSrAEAwksa0bAmsZEW5RIiJVWGH3TyFEZxghIp-rAF18TlbAdy0w7oIkvbHgz2Yxo0ewDu0dkw-hpAcaIXQ5Vo3qdX0oGlb279DRIq0yvF04UruiiM0K93Hk0arCwvHeODlpFiSTMkBQlKCn3xRL-pmEmzCYURXgY9Ic8eXnmaRFlz5TlkVsSbuqQRafWnNDCa9nntkOl88Pk93Wzj1zUOTOb5q7MdeJU0ZpOX2t46GAE&sig=AOD64_0Ojk0fERlS1LXfMjqRwNiFulE8Fw&client=ca-pub-4573231550355221&dbm_c=AKAmf-CP3U5oYyH9gdilKOPEyN4e52ixrukw0JtyrOWB5swStQGx86JD0MuI_Ja8mI67nSO_l4DZmBVcEoKmcriqdLTSFMP2ii7laGrU9fFgFqCEpfb5-7Fs8MGqIYk3aWxgdt6GL1uNV6RFeUWesE4tDBPcezHYauigPTHfEFQZMIDGGaT9nPix6O5eF4zmKfBerhIQqLCExfrMGgGR7UBFVEBj8GXv-ALzDeQdQhl0ZiPHZ_AMEJS2lXnaxMtvlGhEwucqM-saYmLXiFFrFBlssoEvMilU80RKCC6kk-fVeeimVvag7Jo&cry=1&dbm_d=AKAmf-B8ou3G3LepPqFPo5Zs4JnT-g8uSHxoKvk_bIqaPmoIBuuoBpM4pr6U2i9jcKmu4a0fvs079cnnF6bjWMluAHeZweVuUx56PTHoFpjyrcegz86GnQxzVYrJMMNt4RNthd6p8DeSA7a3u7-v0jzcrGJeP_mk_o7k0F1LfhCpfHG-au7hxDU7sYFkBFDJQxfw3XBCumburDyWW5UIXX7Zln07CmgbiepnkPJcffE2ZjMLjnkeV0QFm_saJXdOI6WJ60vuojd7ptTtvZCqLbmsAzI1dhQUwlwWiSR5meQ3BEzYar8eNwrdphr9Sy4v2uH8oUPNrczzN0Xbe71Ri05zC994wUbaD3_e5fYqHkXb0_ihF_k3ys3djBtTjzTZ5E3Y0kvzheY6OwRHlHjQmPfNvw8RJXDVozFNTYoZA51fGqVMqwgxjP2YdkD6FZ4DL4FX_DLEwHuzdPB-KzQVp-AehoySViuspyAsIHulvfNQIiJx5jqdiOj8MGokLxZKGGx4bRRvmnINVwPtwQthavWtJpatY23_h0sG7T8DNhSKthngYOCTkgnMbQ3v93C2UmlEF2vE2v5LxGQxdhknERDUh7rRJfG5KCJbnvlh9yWeDWlVomX2W3CM41UqYyAmXaNpuCfOIUmWczVE_vIYoeSOx9niP1UCtj0zOT-abFmX2jWoUahziJxQbRfhCqruKppTq08YjzajwqAPUdjZcRsk1IsRSkpn7w&adurl=https://servedby.flashtalking.com/click/1/295044;10093636;5651656;211;0/?us_privacy=!!US_PRIVACY!&ft_partnerimpid=ABAjH0jtGqvhaKDfszBwWhwFL1g_&ft_impID=8C0FE09D-9EA9-98EC-95FA-935F5C7DFA57&g=65298AD83124F3&random=995989.0263413773&ft_width=728&ft_height=90&url=https://www.adobe.com/de/acrobat.html?sdid=SBNHM9D2&mv=display&mv2=display
+            - iframe [ref=f1e18]:
+              - generic [ref=f2e2] [cursor=pointer]:
+                - img [ref=f2e3]
+                - img [ref=f2e4]
+                - img [ref=f2e5]
+                - img [ref=f2e6]
+                - img [ref=f2e7]
+                - img [ref=f2e8]
+                - img [ref=f2e9]
+                - img [ref=f2e10]
+                - img [ref=f2e11]
+                - img [ref=f2e12]
+            - link "AdChoices arrow" [ref=f1e20] [cursor=pointer]:
+              - /url: https://www.flashtalking.com/consumer-privacy
+              - img "AdChoices arrow" [ref=f1e21]
+        - iframe
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]:
+            - img [ref=e25]
+            - text: Elements
+          - img [ref=e30]
+        - generic [ref=e34]:
+          - generic [ref=e36] [cursor=pointer]:
+            - generic [ref=e37]:
+              - img [ref=e39]
+              - text: Forms
+            - img [ref=e45]
+          - list [ref=e50]:
+            - listitem [ref=e51] [cursor=pointer]:
+              - img [ref=e52]
+              - generic [ref=e54]: Practice Form
+        - generic [ref=e57] [cursor=pointer]:
+          - generic [ref=e58]:
+            - img [ref=e60]
+            - text: Alerts, Frame & Windows
+          - img [ref=e65]
+        - generic [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]:
+            - img [ref=e74]
+            - text: Widgets
+          - img [ref=e79]
+        - generic [ref=e85] [cursor=pointer]:
+          - generic [ref=e86]:
+            - img [ref=e88]
+            - text: Interactions
+          - img [ref=e93]
+        - generic [ref=e99] [cursor=pointer]:
+          - generic [ref=e100]:
+            - img [ref=e102]
+            - text: Book Store Application
+          - img [ref=e107]
+      - generic [ref=e111]:
+        - iframe [ref=e114]:
+          - generic [ref=f3e2]:
+            - link "Advertisement" [ref=f3e4] [cursor=pointer]:
+              - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsu0z5lAXp527sRT_UnJ2Z77rgTODauRJrDtw6AEGuHS-cljTQ8F9oy13fzCTuTX4tWu3PhIswG7U544nCW_OM93vHJXiG2UeeHhfM_Mvhu6E3TC7KZQoS-k0iiLl7U8RJdEO0YAorw7J7h8wtW5x_Nbw5jlSonNf6xAfhI6B55krJVrVKaQMxlpG7IUpsIT3l_oEHALnYUWMTWCcbp705SYTIRM-m5iL_vCT-OvWQqtMmlE-QH2FqRaI3CA3YkOMt_KqO-FXI_7brzziZcqlCAmYmRxdmVhc5dsRaKqFVHmPNm4LxmuigBNT7Ub4pDK5qYW-L4IVTgvxc_KiArhlbkeN8NI0yzTYxMBmAKqol-QG85DN6WSrIvmPEX5urTSKWSLCsmxvXqhsSFgiY7LAJvQshnSu6WwcAW9nyJ9WRwJaAaT0huq698shy4cCwG3WdhdUML8V0Sui1ai5HZOxgki80Kh8CU9AS9dvrghM94DiVZmQ5xWsWi980b0LtZwuug_jCzmnI-2ZYLhOypbz3WypRU5q2d9ZRCfogsuqRiUnLqVH_8sC-yZX3xLZr6xxxpQzoT9pnVPXDJKl0_9yzxWPeQ2IKhKYhiIqpc6Z86TTXGwD7AKSf01EyPttcm4ncOObfqhfx3GKQrTzaqPnolmOOtn16jfrgBpF6ozcAm651PtpfW0bz4hclB21UEZioVUMyUv22xTg65MHzL4o3F8juzqQ8FX1QAbee4yujOMycn3RdOuyRM7HUTYfwbWOCWKVgRG7ULcMBy4871LdrCEnZjYUgjm9vA7jgORqJhwcOnr47otj8yrP-dbW6sF3bL-3Uyn01jpOmvf3FGIAda_7mNnpI1_plntP7twTKIF-__Inv_T3dxRU3h8nPvsNxqiBLkRNEuCO-g2UwUp3VVwE3qtVTJEL2Tzp-CJhZfBHE-xilL4vvtd2-2DVwolidMv1AJBSxfCV6vlcl5bQF5MCHBy9gxLt2vG2kERKszt2VY_obLxtLNRboPmYJ7uyD5zoCbvBGgxkYAaiN0ZFf-eFHAEPTziBPswAcIMjXAE19-nWlkV0JfhzIKg2kYNHzzeX0jB22r1oV0Nf38AYjbtl7-z0KG-6WDClekDM1U3qepXuiuir9PhelOk05wfLay_2TfwJ2b-Vgr3180oi7DGv0ggA52Xcp6-ujW5ZqpxUbGZVtAn6lMvGNlGTcP7rELjbkRiW3W4TUYSmk5PdfIPI8doeCRFWjQWYm0xnEMeprLMXA6B2y4MOY-Py1UYh7NP9Q0y8kuwFyW7z4refKGTxGnHerdW8lQFiwthkWzOA2rYvHPeJd_nBHGpR_silhOUvNrO9_Phu2Nw0mHAJlp6iO5m1K_31smXNMGPnlcwANiQh1CBu5wq37pYphvPGRGCoQ7XVtda9X2SSORnAz4g9gq070hwI0yx52IGrkaBqQWnFfYlmbr6sSqjTGJa5f9dXj_Hys6nIzZGdVwGLMMT0OweKSt99YsAqXspoxQNnkIl0NxD3gy3Ovw4MGPdqN6FXirPFgicp-R1AwYXt_Di0D3fzNFXYgg2b0tScvIqslYh02PbJJTbefQD6DFAIQuzxuLsKq35O-yrg5rr4TCj8SXbfSh00SeiSTKDMK0qb5qKF_Q6DV6_OTtaM7V2Z2mQmbClGoSUFYgnvLiutGqcWvThipD_3uDN3q5YjSI_RKykqRAHndUV9cRHlmr9p7aR676uojQgdMn5laUJLZCmdSjZq6i6rnYHLTPmycLhgL_TY3FIIY3zY83o_1WT2daucSpRLb4cu48rO8GLm-piIDPhj6Rrc1OP-Fk3M8A5fLxqym5nRWdYnlIgSJNvSqQU1Ghw8oMurzESpI83fb6hU_71otI6nHqZZdWJcdADVlyK4p27fY1MGpBlIizdHzdugqiI8NzS_dLI5DRB4gLQ4lNPKDIWSD7derPJY5dRkHYoBJNsh7qjnAmjsx41KyGpgziYudS43q18qNovkI6Aava4DvaNsTbnCZi2osGKlOlDQVFk_Z-_cXOIRy3hVyEiCJHTy3Q6r6xGwDVA6hf9X26_LhR36Q&sai=AMfl-YT0CZSJ-JGd6ztdJ9tiaDCC5B8owPhnbm03aEZB6lD7sQSs35wcurLANzG3pxq9UZz3D-rEMCK5YQRIbf63wBILR-QQYyTTt042PX33WBOVk3BmVFKWcm3fFoIpaxEUcwod_yVfyWLrUvNXAVhtTMDb1kN9ZdIo3IAkbBw0ZE-p3y3rPMBZClvLR5aQ3RSL9T1gltm_uUaK1i5SCfBCxTytUx3VoEfksinUp3T2NktFHLWicmK9RAMlGKlLG_83ft5acWU6nzAnclbV8bMUpmkX1OvegVOb37Vj110jezzKLm5_iWvichqP67iYSZHqQw8v4urdaG2SRWTHhUBARgJeAo1nCN_r6D9bm_EYWjavYk15dT7KAUS6tiUyu_6_47LnG4vlR-EVyzlltshSQUMan5G-2qKanPQGGRewkpJHou9iQhR0aNZ0zIblGxxaecbCLYK21YlwGCJ3tBzNLh47YWCShNDdKMagJYI6ocjnXQgBuD64GXqM0UKEBGidMrjJ6sfS7USEpbUfRLfr2pKWBnainI1CGw4-k6LJB_0DsETUIpS1B51NdDXiXs4hkx0F_vJS9Pj3_u2hkcPEPLb89mSx9eNhq8z4tmEjfBRCJDyuoHwUzYrnn4TEZZKRUlq3Ag&sig=Cg0ArKJSzM9HPoIGVGTS&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly90dWhvZ2FyLmNvbQ&urlfix=1&adurl=https://www.tuhogar.com/es-do/productos/suavitel/cuidado-superior-fresca-primavera%3Futm_medium%3Ddisplay%26utm_source%3Dgoogledv360%26utm_campaign%3Dc509000_dr_wm_p_hc_fbrc_suav_suav_suavitel_15092025_30092025_s_loc_d_std_cpm_gm%26utm_content%3Dstdb-na-suavitel-masterbrand-728x90%26utm_term%3Da512089-dr-suav-int-3p-traditional%26dclid%3D%25edclid!%26gad_source%3D7
+              - img "Advertisement" [ref=f3e5]
+            - generic [ref=f3e6]:
+              - generic:
+                - img [ref=f3e10] [cursor=pointer]
+                - button [ref=f3e12] [cursor=pointer]:
+                  - img [ref=f3e13]
+        - generic [ref=e115]:
+          - heading "Practice Form" [level=1] [ref=e116]
+          - heading "Student Registration Form" [level=5] [ref=e117]
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e121]: Name
+              - textbox "First Name" [ref=e123]
+              - textbox "Last Name" [ref=e126]
+            - generic [ref=e127]:
+              - generic [ref=e129]: Email
+              - textbox "name@example.com" [ref=e131]
+            - generic [ref=e132]:
+              - generic [ref=e133]: Gender
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - radio "Male" [ref=e136]
+                  - generic [ref=e137]: Male
+                - generic [ref=e138]:
+                  - radio "Female" [ref=e139]
+                  - generic [ref=e140]: Female
+                - generic [ref=e141]:
+                  - radio "Other" [ref=e142]
+                  - generic [ref=e143]: Other
+            - generic [ref=e144]:
+              - generic [ref=e146]: Mobile(10 Digits)
+              - textbox "Mobile Number" [ref=e148]
+            - generic [ref=e149]:
+              - generic [ref=e151]: Date of Birth
+              - textbox [ref=e155]: 15 Nov 2025
+            - generic [ref=e156]:
+              - generic [ref=e158]: Subjects
+              - textbox [ref=e165]
+            - generic [ref=e168]:
+              - generic [ref=e170]: Hobbies
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - checkbox "Sports" [ref=e173]
+                  - generic [ref=e174]: Sports
+                - generic [ref=e175]:
+                  - checkbox "Reading" [ref=e176]
+                  - generic [ref=e177]: Reading
+                - generic [ref=e178]:
+                  - checkbox "Music" [ref=e179]
+                  - generic [ref=e180]: Music
+            - generic [ref=e181]:
+              - generic [ref=e183]: Picture
+              - generic [ref=e185]:
+                - generic [ref=e186]: Select picture
+                - button "Select picture" [ref=e187]
+            - generic [ref=e188]:
+              - generic [ref=e190]: Current Address
+              - textbox "Current Address" [ref=e192]
+            - generic [ref=e193]:
+              - generic [ref=e195]: State and City
+              - generic [ref=e198]:
+                - generic [ref=e199]:
+                  - generic [ref=e200]: Select State
+                  - textbox [ref=e203]
+                - img [ref=e207]
+              - generic [ref=e209]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Select City
+                      - generic:
+                        - generic:
+                          - textbox [disabled]
+                    - generic:
+                      - generic:
+                        - img
+            - button "Submit" [ref=e212] [cursor=pointer]
+        - iframe [ref=e216]:
+          - generic [ref=f4e8] [cursor=pointer]:
+            - link [ref=f4e10]:
+              - /url: https://clck.mgid.com/ghits/24459240/i/58092122/0/pp/1/7?h=jB8CdYe-ukH3JxNzbW12iYAytU3VNv4Yt1p50Ym-RBZzuC9W7MlDGqjalXbV-V2gTK7yXZWyrTb_ZuDxE7zGETM8iBuT8eqYYK3-gyO4Crh3saOHaNH8uw319DwiNXni&rid=e926e1a8-c284-11f0-aa17-d404e6f98490&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=pafTJ0SO7sEg&st=-240&mp4=1&h2=w0ECGTgaj7VA3loNm6zqwjotcHMnYqNGVwm8XjpUrIS0S7QsOb4TyE5H_wq1CwLYeLzKGGAS5rxuD8GOZAmUIw**
+            - generic [ref=f4e13]:
+              - link "BTC Income" [ref=f4e15]:
+                - /url: https://clck.mgid.com/ghits/24459240/i/58092122/0/pp/1/7?h=jB8CdYe-ukH3JxNzbW12iYAytU3VNv4Yt1p50Ym-RBZzuC9W7MlDGqjalXbV-V2gTK7yXZWyrTb_ZuDxE7zGETM8iBuT8eqYYK3-gyO4Crh3saOHaNH8uw319DwiNXni&rid=e926e1a8-c284-11f0-aa17-d404e6f98490&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=pafTJ0SO7sEg&st=-240&mp4=1&h2=w0ECGTgaj7VA3loNm6zqwjotcHMnYqNGVwm8XjpUrIS0S7QsOb4TyE5H_wq1CwLYeLzKGGAS5rxuD8GOZAmUIw**
+              - link "Hazlo 15 minutos al día y gana 27,000 pesos cada día" [ref=f4e17]:
+                - /url: https://clck.mgid.com/ghits/24459240/i/58092122/0/pp/1/7?h=jB8CdYe-ukH3JxNzbW12iYAytU3VNv4Yt1p50Ym-RBZzuC9W7MlDGqjalXbV-V2gTK7yXZWyrTb_ZuDxE7zGETM8iBuT8eqYYK3-gyO4Crh3saOHaNH8uw319DwiNXni&rid=e926e1a8-c284-11f0-aa17-d404e6f98490&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=pafTJ0SO7sEg&st=-240&mp4=1&h2=w0ECGTgaj7VA3loNm6zqwjotcHMnYqNGVwm8XjpUrIS0S7QsOb4TyE5H_wq1CwLYeLzKGGAS5rxuD8GOZAmUIw**
+              - link "Más información→" [ref=f4e19]:
+                - /url: https://clck.mgid.com/ghits/24459240/i/58092122/0/pp/1/7?h=jB8CdYe-ukH3JxNzbW12iYAytU3VNv4Yt1p50Ym-RBZzuC9W7MlDGqjalXbV-V2gTK7yXZWyrTb_ZuDxE7zGETM8iBuT8eqYYK3-gyO4Crh3saOHaNH8uw319DwiNXni&rid=e926e1a8-c284-11f0-aa17-d404e6f98490&ts=demoqa.com&tt=Referral&att=4&abd=1&iv=17&ct=1&gdprApplies=0&muid=pafTJ0SO7sEg&st=-240&mp4=1&h2=w0ECGTgaj7VA3loNm6zqwjotcHMnYqNGVwm8XjpUrIS0S7QsOb4TyE5H_wq1CwLYeLzKGGAS5rxuD8GOZAmUIw**
+      - generic [ref=e221]:
+        - img "Build PlayWright tests with AI" [ref=e223] [cursor=pointer]
+        - iframe [ref=e226]:
+          - generic [ref=f5e2]:
+            - link "Advertisement" [ref=f5e4] [cursor=pointer]:
+              - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsuk6SwugigD5-jOlkJTbT4D1iw4SkNVT04t0e1X0XYlqVbkGxPgdeCDPsioD8Zz9RQNWo6Mx7VQsms3nOiJM2bmwoTpXw9YvnT2N8xbMXnqsdgT3n3lI-Ib9koizGx5rnPewkMEsuUbt5bPMMNIwjrGLefBOSQEHcNTNDMze4ls6bJ_yUJ9gUfItj3v6BiYzkzlnZ_pNgmKaZ1y0SO5CHmNsnUxqPAIPNCrJA-XMR0iF-4bbt_kMjfVTZAIIojebeQJ_04pjhBdCfhRuR9b2mFCLgvT7P0Bx8ucKMkHGY-Bgu6MqewPvgncX8G_9y_v2Pe6u6tiCQSYQcjrtEE5DH6spk66Lr39kCC6p5TEXTFqJacbON6pKipGcPr2H3NyYn40Pmso-rgJb8Wt9vThULcpreIR_Pw2iPJmWyreV4cQ0WXIGNofF39VzrA2j5t3vAjo19gLgmRqRHNtp9_YjeL2tDbfuC-WKkwRiap7vWVtLXfpg9Q2NBRqn_B6qBp2c5G26XrlQr2A9lXFMleRQkHQct4t2R6hK5foREAG1OqjoMjzjHm4WVQTggQLjrl0XXeEeMf3fHZUJCGiXzSfUF0ak0Fg7xY0i7V-NmB3_cJNLphAoyl8Z8EZAvBqPoXjw0q5PpEI0FgyN5wXy6YJq6V0R2TeunNsMh_i3zw4CCMqXseh-XzzU2ShE4w8l3LqMncdDxfaWIB-eUgXEUTYzGk8Ok102W5pIwLKITDGLu6-riSXQ2zY3sQfNiRZ1b4KzKF8nlfNbUtaVSdxZtwhdRWLKkidgTm2EBps4o3UlfGc9Trawn4mgfZlD8o9W21FC040IPnE7paesuBwMom6CU2p6Qm7_yo_u7SzvYft4ZXtX_kexzyywSUkINXSu4QlQEdjhNI3GU-p1GMik_LxVcif0PENIe2ucyGRL6oMAqUC6LjkSZ-uzJJYJTAeRBt22ALiqqeMpzY2xEzLMjWXdQpdaOp9MXkOptTHkYXoqAELf5forAbWN3ebX8pslZntvofGnz0Iq6H50wvV3L-Txi2dP-3OOUJxr8QLbY9Wo29ce5ENeUQ0mR89t3uSZq5tB_ZqOVf49gwNfnjHif7Ab_--Da22S_kutnmI7hVmvkY52XB1_Ly7Ofp22kplROvEgKpgzTMbmSu-Y8eeH60ZMZfw4ShvkKN5x0bcqtG6yaToD92uCyCGgil0Lmj6gNjBtpy7-4OJo6w7CfAXbsM-AQmYciAIGvV21DQ2IujtNnfXQ4mU4yeY5JYqBekja9aiTreLVxEaifwL4CRGjJJf80kxRppdwYDY29u8u-wHJ7ja8ju3OCVCxLXoGx8-VPqt7sAJoCV9Y75EMwzCb0IUmWvAZb6JNeBLifOfoWD4cezaghmyRp20zlkkCawEW8r4XdhccgZ5ZVXg6hZ6R9IwjKC1kxjSmoSkddQ8o51MkbFjzdNJPe2lPuZgg_6FzLBRXEOjMBFN-xiUOu2QrLi_cWUEReiGT6ikdkTyS7GzBVc2C4NZ2byAk-B376_fHLRPpJ1rw5k3hov0x7CG3heXkY08rSMdQUSN4VrzU_QDDul6Qt5vT2LEjNH6EYK1nnPEAH_SZwKg-IsEOGru4BVEz1Lvml-0LKKHXrI42PBvuxuGEUbBVyXrIeNwlCmykrK5DmFvBnJXSV5JIZpNR6OzIyUewRJNDhTJWJqyo6e-ygub--e3sRRFJ85rlL3YnFJrVqDe1QeZhuMJB44a8InFo4Ky5cZigRbpKw_x-fvhbekD43hq0gSKFNBB8mtD54PeF1pAj_Avoj6w7tn91MIzayxF8e4TdWpT-OunAvNWd03naU-s8hAAhGSzFSpR2aJJELP_4KEbd1NC_UKqpm9bb8Kr-cb5T70AXUSgF8MM4Ng4AvFA0pjYjJfasPMWdm7HKI-lpVLmmJgGO-CnZd8KAIo6DO6x1sf4AwHNth_ZhijD25DXQmWf9uck76vTAEQH0Mzgd0VtiqW4RS44HcO3bD0LE0jkf17bsv41elFkq5w_0-W_DS81_tvP1bd-CKSB_4MyW5euOpdxS8syxwRmGuCBIxU7v-IjhrYKMo6n1K6r&sai=AMfl-YSnxJAlLnsz2seY-EB9DUmCRvmvMvxc42GeXOoF7zN22R_vN9oeAksCDk2ExF9Bic3srh8go5KdXEM6_qvAu-rLsz2HLKrh5LoOsiwLVHExti1Q6iyHFtwsgP44aKNMweLONIqSbGtKRd0ElbxmnWNuXNmbGgRMxBlCb2dKtcfDklk4LyyizpSoI7teVnc_n75J1aYnSVjY_vZ1pj0FpxJPcMpIcrf2SN0_iEsObEn2QxAww6q2TCbyeTXE8RWfG4913XJ8ki-5cQioCdzCaQTGp5evGmx7dtOBX0dS4ZSHE3RJXMpto0L3k2iQ_XFbKIkqIbZqXAKbjaGkN16NewhtMOYVrmA4No7LKpFlxhwl5obSY_c6mpvjI7NwwmmbzDg9fJ90MOBk55ue-HmmFEMX__k04AyVC_aGY23v_wdo9QMkVbpGWnbKLVjcSAkoByaMYf_eK2xWLJDwS4b8rvBhOKgsvLecxL-cEKSyaI7dBIEWF1TtcT7RLbIzJmLFcJeJ0WQI7zD11MgH763kPo_RW_psFCrVhc1-bgSEvVXNRAnfY4GbNyEQYC0H3fooiiCZMpb99fzpXw9cZxRvqQF3f0od5C8YEkOUnaoxyj9JFBXNvFXvvh1WbNeNGzlwbK7G_A&sig=Cg0ArKJSzHoxQCLiF14h&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly90dWhvZ2FyLmNvbQ&urlfix=1&adurl=https://www.tuhogar.com/es-do/productos/suavitel/cuidado-superior-fresca-primavera%3Futm_medium%3Ddisplay%26utm_source%3Dgoogledv360%26utm_campaign%3Dc509000_dr_wm_p_hc_fbrc_suav_suav_suavitel_15092025_30092025_s_loc_d_std_cpm_gm%26utm_content%3Dstdb-na-suavitel-masterbrand-300x250%26utm_term%3Da512177-dr-suav-int-3p-basicsolutions%26dclid%3D%25edclid!%26gad_source%3D7
+              - img "Advertisement" [ref=f5e5]
+            - generic [ref=f5e6]:
+              - generic:
+                - img [ref=f5e10] [cursor=pointer]
+                - button [ref=f5e12] [cursor=pointer]:
+                  - img [ref=f5e13]
+        - iframe [ref=e229]:
+          - generic [ref=f6e2]:
+            - link "Advertisement" [ref=f6e4] [cursor=pointer]:
+              - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsu6JoXBv7jdqhpFj9HFUcVg2kqzakyE8n-d7E2kiyxITi9U14r4X2HCgmngxgfUV0nkCXmueouG8dZylHdxzngES7r-waJ4HJEVHjTwXveE4ef9r5mCH45kJz-SNfwwTRx0PiN-Rsqif0Y7mqJyZL1vmBpxgWn1OemqXJWZWBP785Hk4AMlb51DRbtTxNRpPpr2KJIh_j7gf96Ujmk2VXsfBXoNQDb0HqBC19M4E3vz-YWKvBXx2GDy5kQq2K5WfxmLaWRrqLEZDHMTb8qa9Scq51ZLETBwrmEh5gyW6zXMQptzDmQlkx_X9fIq8vPWXtt1aoyEzJ-TW_1pi_9KIf4T1eoL9_XQ01ozrbD02o8uDSK5Pymr83lzFmcbm_zosLu6lkzBLfcKEXmTp4LXgio9B8ouPAb0uTcvjPLNgjrA58gVbeX4Qgo-Vq2GtKs6g8Cz5EjoFQeLpG7oTvkau2q0skZp1FzSCCLIV-IRKo4cNFslYUIrb86W7VLcEbKFS6sgfNXXGq3WEMqwjoRHHo1c_eV8aVpl-WisVjfaAz-LtnYW_u5c2aW4dk-Jq4uqy-CSdnsxkKfrcW2p4e6RBCED9F0RCqjieSHsk1qOZpKMJYFgWC94o8O9Vl33Yf4k0cLMGXLObCHlufr-SYK3qkoPC_oIGqZ43Vcdr8n3Z0LGfenvOTWLlbmiGT3x-zE8pcOIVWGyO3geFU6IzSgcxv-L9o6tkFdWeMI5V2b3DsHg0r0MRpkuQxVBlhTnQjvpdzIQfb6Kds0sPVVIhzIy7XIyohRTwI273egXrOsnK4en0g1yA_YSluQJ-kPRvBkaGqbbj_WAI7Y-ls65D4Yn2Uh6k9MffyB36jTdpUe_vgNBRfHatWIMawN-cL9fZIaovJ93306tsdxJ4nHRY7hmTmOX-s_G2thEvx_HPrq4Fa0D5MIBZQ9TKQ2Mtip8YiJYRbaii-3a6-oniLVBTLIa56mPYeRkFeQwXWC0H-8LgEr-bIDpXuFkKAD9NHcbHabcjIAcwNcURsw0DPpUHFx9xyb0g31co5VasmgK4XmnV-xfifh66gooz-rLa3DmuNUzsfF3cXQAbgnZlTi8uGySDGSvSNJRBgfyLw4jExhbIhywIBROfFDoIh42CE3vtf5a0yIePY7eDEAyahvHl1soE5p6DgMYqBk34T7UEJ2LiZRLQCNy9wC0XYw9M91F00Xwqv1tR7s1BSSJAzOUKbKuC3lbgyRBXm_c0PVzhhsDsdzwDn3Fsr0oYt2hELpuOeOtJksU7Ye-8JGwZdrlIJdwe8ros_VNEFSTeset1G3cCxh9i_B6mCBbtXmkyQl-QQ4bvtRfZYm9zpIk_IhNA1LcJGsBOgEJWji6OxpNdr-cuxrPbCqjwLt85_XK6Y_bFhzYSZbCIOanSboaDCeOOP96vbFvC_mR1stqOqgSTHCpJFn-dcqtEaRXbirhk2h3mq29qHlUnbHhoIiGrJrHiSVBSZu8dAb5-BObBgmbWZaW90j5XaDGyFUOhI2U4qEl_QgEydKpzIRUlc18Y0AFVvuCZO_pl2R7jCkl35Zo1AuJ2lvrJVBUcAAcxp0cEZDymWRPlQGkPzV8z0i94YI6Ygy7nNwVpoygQzeG0fzUoWi7y35RpKx1xoXKlNXQ8_m-nU2kGfyuLpTYiMFtD8psHYeYoSFial2U9h8qzFDBFTKoTm9l7-wRJSz9HwLO_hn9FqAI2fHkOsSJNR-zQRd3xoi8DUIww-sVeiAAg5xRagjEe_JXCtYtJw4Okuaq6yXBUS6DziykPdyuMXRrF2twwzHbgMRh0XxGfm0PgSn3w0RV7_3WutlmZTryIECiqF8H6iwwF3ftX0p9UYiz8HIG546e6eFo3QoKc9iwj9z82M_W8Jbz923ce516KEofTK1qgg9IGR7QLgfvZXIf3rppjVjUdTCLTA5dop7PmNAnPFi0dxe0p3yuCRw8Ah0N0HiVIci2WFzNeUM5ry-CrMxakhb8OUcVCpSH9g9Y3uxtG3X9MUthfCqR3qF1PeXJ6_vH26awvWEhAkX954iToNFFdjfF832Mg-WOrRYQ1zcRkLMFm3kj&sai=AMfl-YS6IYRSVTWHumhQVCiJNHUN4Byud4lJreI7wlhJKrVBLWfp1PqRm12FP11sPdULDpgYBQsPV92tlHRa9Je1usvT_5VFj-F7Ixv3CygoEjFyoah-pUyjCelbRgYZEgi-3OjFkrIBswq0ypKXeW_MauiHiFr2wsINoA3pZTFIGS06s_XDhrhJJIL-WAxTKoE3PKah5aNCtMAOV18cKY7I0u6dUa-KnWHh7MuKe2pBFRzZ4E1suDO67OvoDLUiR7l4_KYGzhJeyjkyr8MFmGnXLWc94UV_vCmpnx9P3ej1WSpYE4KP8SjY9QJZBZl81RRfBaX9xvBBmhDuO7P8LLj21ym5eJm7G-MXe8OD6YUcOCorfJEn-lTZoXrZKkvJi3iIs8TcY-FxV9tYV2FtdikVNxDChzNFDrZAsuvCHXolLzFnQpyR8aflqdMA85Xvq8YpuOOeREU1O3BjebrgeNoLkkdC41obOUWz4AT2DVfyFB_xLeMpm9mvuOwbC_9P33LwE01UPi-vfsmEtfi8p0zKU_rpUkSMi602aIvEkZ5MufZLH_cd1ngpucUYqIVFtSMVOsXUZNXoDNKVkM6ckYm6OItHuohvZPCQFmgZfyK9N2PC5bBhDO4vQIMMkF2YHW-_dx3PfQ&sig=Cg0ArKJSzH7T_JiHZSIC&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly90dWhvZ2FyLmNvbQ&urlfix=1&adurl=https://www.tuhogar.com/es-do/productos/suavitel/cuidado-superior-fresca-primavera%3Futm_medium%3Ddisplay%26utm_source%3Dgoogledv360%26utm_campaign%3Dc509000_dr_wm_p_hc_fbrc_suav_suav_suavitel_15092025_30092025_s_loc_d_std_cpm_gm%26utm_content%3Dstdb-na-suavitel-masterbrand-300x250%26utm_term%3Da512177-dr-suav-int-3p-basicsolutions%26dclid%3D%25edclid!%26gad_source%3D7
+              - img "Advertisement" [ref=f6e5]
+            - generic [ref=f6e6]:
+              - generic:
+                - img [ref=f6e10] [cursor=pointer]
+                - button [ref=f6e12] [cursor=pointer]:
+                  - img [ref=f6e13]
+    - contentinfo [ref=e230]:
+      - generic [ref=e231]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

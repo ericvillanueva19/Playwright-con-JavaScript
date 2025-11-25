@@ -1,0 +1,12 @@
+para hacer validaciones 
+
+await f.texto_val("//input[contains(@id, 'wsf-1-field-29')]", "Erika");
+  const valor = await f.valor_campo("//input[contains(@id, 'wsf-1-field-29')]");
+
+  if (valor == "Rodrigo") {
+     await f.texto_try("//input[contains(@id, 'wsf-1-field-30')]", "Villanueva");} 
+  else  {
+    await f.texto_try("//input[contains(@id, 'wsf-1-field-30')]", "Perez");
+  }  
+
+  
